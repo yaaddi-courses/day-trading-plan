@@ -1,0 +1,55 @@
+section,deck,pack,level,keywords,terms,kind,main_card_id
+Foundations,What Is Day Trading?,What is day trading,1,day trade|day trading|intraday,day trade|day trading|intraday,teach,2
+Foundations,What Is Day Trading?,Day trading vs position trading,1,position trading,position trading,teach,10
+Foundations,Markets & Sessions,Exchanges and tickers,1,exchange|ticker symbol,exchange|ticker symbol,teach,14
+Foundations,Markets & Sessions,Trading sessions and extended hours,1,trading session|pre-market|after-hours,trading session|pre-market|after-hours,teach,20
+Foundations,Order Types,Market orders,1,market order,market order,teach,28
+Foundations,Order Types,Limit orders,1,limit order,limit order,teach,32
+Foundations,Order Types,Stop and stop-limit orders,2,stop order|stop-limit order,stop order|stop-limit order,teach,36
+Foundations,Bid Ask & Spread,Bid ask and spread,1,bid|ask|spread,bid|ask|spread,teach,42
+Foundations,Bid Ask & Spread,Liquidity and slippage,2,liquidity|slippage,liquidity|slippage,teach,50
+Foundations,Brokerage Accounts & Margin,Brokers and account types,1,broker|cash account|margin account,broker|cash account|margin account,teach,56
+Foundations,Brokerage Accounts & Margin,Buying power and leverage,2,buying power|leverage,buying power|leverage,teach,64
+Foundations,Checkpoint: Markets & Accounts,Checkpoint - Markets & Accounts,2,checkpoint day trading|orders|bid ask|accounts,,review,70
+Foundations,Trading Platforms & Tools,What a trading platform is,1,trading platform|order entry|watchlist,trading platform|order entry|watchlist,teach,74
+Foundations,Trading Platforms & Tools,Platform types and key features,2,charting platform|real-time data|Level II quotes,charting platform|real-time data|Level II quotes,teach,82
+Foundations,Trading Platforms & Tools,Broker platforms vs standalone charting tools,2,execution platform,,teach,90
+Foundations,Trading Platforms & Tools,Desktop vs mobile tradeoffs,2,hotkey,hotkey,teach,94
+Foundations,Trading Platforms & Tools,Commissions and platform costs,2,commission|payment for order flow,commission|payment for order flow,teach,98
+Foundations,Rules & Regulation,Who regulates day trading,1,FINRA|SEC,FINRA|SEC,teach,104
+Foundations,Rules & Regulation,Pattern day trader rule and 2026 change,2,pattern day trader|intraday margin requirement,pattern day trader|intraday margin requirement,teach,110
+Reading the Market,Candlestick Basics,Reading a single candlestick,2,candlestick|candle body|wick,candlestick|candle body|wick,teach,116
+Reading the Market,Candlestick Basics,Bullish vs bearish candles,2,bullish candle|bearish candle,bullish candle|bearish candle,teach,124
+Reading the Market,Timeframes & Charts,Chart timeframes,2,timeframe|chart interval,timeframe|chart interval,teach,130
+Reading the Market,Support & Resistance,Support and resistance levels,2,support|resistance,support|resistance,teach,136
+Reading the Market,Support & Resistance,Breakouts and breakdowns,2,breakout|breakdown,breakout|breakdown,teach,142
+Reading the Market,Checkpoint: Platforms & First Charts,Checkpoint - Platforms & First Charts,2,checkpoint platforms|regulation|candlesticks|price levels,,review,148
+Reading the Market,Trend & Trendlines,Uptrends downtrends and range-bound,2,uptrend|downtrend|range-bound,uptrend|downtrend|range-bound,teach,152
+Reading the Market,Trend & Trendlines,Drawing trendlines,2,trendline,trendline,teach,160
+Reading the Market,Volume,Reading volume and volume spikes,2,volume|volume spike,volume|volume spike,teach,164
+Reading the Market,Moving Averages,SMA and EMA,3,moving average|SMA|EMA,moving average|SMA|EMA,teach,170
+Reading the Market,Moving Averages,Moving average crossovers,3,moving average crossover,moving average crossover,teach,178
+Reading the Market,Momentum Indicators,RSI overbought and oversold,3,RSI|overbought|oversold,RSI|overbought|oversold,teach,183
+Reading the Market,Momentum Indicators,MACD basics,3,MACD,MACD,teach,191
+Reading the Market,Chart Patterns,Double tops and double bottoms,3,double top|double bottom,double top|double bottom,teach,195
+Reading the Market,Chart Patterns,Head and shoulders and flags,3,head and shoulders|flag pattern,head and shoulders|flag pattern,teach,201
+Reading the Market,Checkpoint: Reading Charts,Checkpoint - Reading Charts,3,checkpoint trends|volume|indicators|chart patterns,,review,207
+Risk & Money Management,Position Sizing,Account equity and risk per trade,2,account equity|risk per trade,account equity|risk per trade,teach,211
+Risk & Money Management,Position Sizing,Calculating position size,3,position size,position size,teach,217
+Risk & Money Management,Stop-Loss & Risk-Reward,Setting a stop-loss and take-profit,2,stop-loss|take-profit,stop-loss|take-profit,teach,222
+Risk & Money Management,Stop-Loss & Risk-Reward,Risk-reward ratio,3,risk-reward ratio,risk-reward ratio,teach,228
+Risk & Money Management,Loss Limits & Overleveraging,Daily loss limits and drawdown,3,daily loss limit|drawdown,daily loss limit|drawdown,teach,233
+Risk & Money Management,Loss Limits & Overleveraging,Margin calls and overleveraging,3,margin call|overleveraging,margin call|overleveraging,teach,239
+Psychology & Discipline,Fear Greed & FOMO,Fear greed and FOMO,2,FOMO,FOMO,teach,245
+Psychology & Discipline,Revenge Trading & Tilt,Revenge trading and tilt,3,revenge trading|tilt,revenge trading|tilt,teach,249
+Psychology & Discipline,Revenge Trading & Tilt,Overtrading,3,overtrading,overtrading,teach,255
+Psychology & Discipline,Checkpoint: Risk & Mindset,Checkpoint - Risk & Mindset,3,checkpoint risk|position size|loss limits|emotions,,review,260
+Psychology & Discipline,Trading Journal & Review,Keeping a trading journal,3,trading journal,trading journal,teach,264
+Psychology & Discipline,Trading Journal & Review,Backtesting and win rate,3,backtesting|win rate,backtesting|win rate,teach,268
+Building Your Plan,Writing a Trading Plan,What a trading plan contains,4,trading plan|entry rule|exit rule,trading plan|entry rule|exit rule,teach,274
+Building Your Plan,Writing a Trading Plan,Choosing a trading strategy,4,trading strategy,trading strategy,teach,282
+Building Your Plan,Practicing Risk-Free,Paper trading before going live,4,paper trading|demo account,paper trading|demo account,teach,287
+Building Your Plan,Common Beginner Mistakes,Recap of common beginner mistakes,4,no stop loss|overleveraging recap|overtrading recap|no written plan,,review,293
+Review,Recap: Key Terms,Matching recap of key terms across the course,5,recap|matching,,review,299
+Review,Recap: Key Terms,More key terms: markets & platforms,5,recap markets platforms|matching,,review,307
+Review,Recap: Key Terms,More key terms: charts & strategy,5,recap charts strategy|matching,,review,314
