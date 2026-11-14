@@ -9,7 +9,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 8,1,multiple_choice,exercise,2,Which one must close within one day?,A deposit|Day trade|A fee,1,,,A day trade opens and closes within a single trading day.
 9,1,true_false,preview,10,Position traders hold stocks for weeks or longer.,,true,,,Position trading is the opposite approach from day trading — holding for a longer stretch.
 10,1,multiple_choice,main,,Position trading holds stocks for:,Minutes|Seconds|Long stretches,2,,,"Position trading means holding for weeks, months, or years — unlike day trading, which closes same-day."
-11,1,multiple_choice,exercise,10,Holding a stock 8 months is:,Position trading|Day trading|Saving,0,,,"Holding for months, not closing same-day, is position trading."
+11,1,multiple_choice,exercise,10,Holding a stock for 8 months is:,Position trading|Day trading|Saving,0,,,"Holding for months, not closing same-day, is position trading."
 12,1,select_blank,exercise,10,Holding for several weeks fits ___ trading.,Day|Position|Intraday,1,,,Holding across weeks rather than closing same-day is position trading.
 13,2,true_false,preview,14,A stock exchange is where stocks are bought and sold.,,true,,,An exchange is the marketplace where trades actually happen.
 14,2,multiple_choice,main,,An exchange is a:,Stock order|Strategy|Marketplace,2,,,"An exchange, like NYSE or Nasdaq, is a marketplace where stocks trade. A ticker symbol is a stock's short code, like AAPL for Apple."
@@ -124,7 +124,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 123,9,true_false,preview,124,A bullish candle closes higher than it opened.,,true,,,A bullish candle closes higher than it opened; a bearish candle closes lower than it opened.
 124,9,multiple_choice,main,,A candle that closes higher is:,Bearish|Neutral|Bullish,2,,,"A bullish candle closes higher than it opened, usually shown green; a bearish candle closes lower, usually shown red."
 125,9,select_blank,exercise,124,A red candle usually closed ___.,Lower|Higher|Unchanged,0,,,"A red candle is the conventional color for a bearish candle, which closes lower than it opened."
-126,9,multiple_choice,exercise,124,Bullish candles are usually colored:,Red|Green|Blue,1,,,Charting platforms conventionally color bullish candles green or white.
+126,9,multiple_choice,exercise,124,"In the usual Western style, bullish candles are:",Red|Green|Blue,1,,,"In the common Western style, bullish candles are green or white. Some Asian markets reverse this, using red."
 127,9,multiple_choice,exercise,124,Seeing a red candle suggests the stock:,Rose|Split|Fell,2,,,"A red candle conventionally marks a bearish candle, meaning the price fell over that period."
 128,9,multiple_choice,exercise,124,"Open $10, close $9: the candle is:",Bullish|Bearish|Neutral,1,,,"A bearish candle closes lower than it opened, usually shown red."
 129,10,true_false,preview,130,A chart's timeframe sets each candle's length.,,true,,,A chart's timeframe — also called its chart interval — sets how much time each candlestick covers.
@@ -360,7 +360,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 359,21,multiple_choice,exam,,A margin call demands you:,Open charts|Change brokers|Deposit money,2,,,It follows losses on margin.
 360,22,multiple_choice,exam,,FOMO is the urge to:,Chase moves|Wait calmly|Sell early,0,,,It means fear of missing out.
 361,23,multiple_choice,exam,,Revenge trading tries to win back a:,Rumour|Loss|Fee,1,,,"It is often an oversized, rushed trade."
-362,23,multiple_choice,exam,,Overtrading means far more trades than:,Possible|Allowed|Planned,2,,,It is often driven by boredom or excitement.
+362,23,multiple_choice,exam,,Overtrading means far more trades than your:,Plan|Ticker|Watchlist,0,,,It is often driven by boredom or excitement.
 363,24,multiple_choice,exam,,Position size follows your risk per:,Trade|Month|Chart,0,,,Risk per trade is a percent of account equity.
 364,25,multiple_choice,exam,,A trading journal logs each trade's setup and:,Rumour|Result|Weather,1,,,It also records reasoning and lessons learned.
 365,25,multiple_choice,exam,,Backtesting uses rules on:,Future data|Fake news|Past data,2,,,It tests a strategy on historical prices.

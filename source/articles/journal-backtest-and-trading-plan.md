@@ -31,7 +31,7 @@ A trader writes a plan with one strategy: buy pullbacks in an uptrend.
 
 - **Entry rule:** the stock is above its 50-day average, it has pulled back to the 20-day average, and a bullish candle closes above the previous candle's high.
 - **Exit rules:** the stop sits below the pullback low, the target is twice the risk, and the trade ends by the close of the day.
-- **Risk:** 1% of equity per trade, and a stop for the day after 2% is lost.
+- **Risk:** 1% of equity per trade, and a daily loss limit of 2%: once she has lost 2% of equity, she stops trading for the day.
 
 She backtests 100 setups from last year by hand on charts. The result is 45 winners and 55 losers, so the win rate is 45 / 100 = 45%. Each winner earned 2 units and each loser lost 1 unit. The total is 45 × 2 − 55 × 1 = 90 − 55 = 35 units, an average of 0.35 units per trade. That is positive. If one unit is 100 dollars, it is 35 dollars per trade before costs. With costs of 5 dollars a trade, it is 30 dollars, still positive.
 

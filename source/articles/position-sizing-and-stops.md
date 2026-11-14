@@ -6,7 +6,7 @@
 When you start, most of your attention goes to choosing what to buy. Experienced traders spend more of it on how much to buy and where to get out. Those two choices decide whether a bad streak is survivable. A good idea with a bad size can end an account, while a mediocre idea with a good size can last for years. Let's build the idea one number at a time.
 
 ## Account equity {#account-equity}
-Account equity is what your trading account is worth right now: the cash plus the market value of your open positions, minus anything you borrowed. It changes after every trade, and every rule below takes it as the starting point.
+Account equity is what your trading account is worth right now: the cash plus the market value of your open positions. It changes after every trade, and every rule below takes it as the starting point.
 
 ## Risk per trade {#risk-per-trade}
 Risk per trade is the dollar amount you accept losing if one trade goes wrong. It is usually set as a small percentage of account equity, and many traders choose 1% or less. The purpose is to let you survive a long losing streak.

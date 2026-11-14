@@ -24,7 +24,7 @@ Let's start with the old rule and a small margin account of 8,000 dollars.
 2. The account holds 8,000, below the required 25,000. The broker restricts it, so new day trades are blocked until the equity is brought up or the restriction period ends.
 3. The gap is 25,000 − 8,000 = 17,000 dollars. For a small trader, this was a hard barrier.
 
-Beginners tried to get around it with a cash account, which has no limit on the number of trades but is held back by the settlement rule on reusing funds. Others kept the count at three day trades in five days.
+Beginners tried to get around it with a cash account, which has no limit on the number of trades but is held back by settlement: money from a sale takes a short time to clear, and until it does you cannot reuse it for new trades. Others kept the count at three day trades in five days.
 
 Under the newer approach, the barrier is no longer one fixed sum. The requirement depends on exposure, so a trader who takes small positions and closes them quickly needs less equity than one who takes large positions. With 8,000 dollars, day trading in a margin account may become possible, with limits tied to size. We do not show exact numbers here, because they depend on the current rules and on the broker's own settings, which may be stricter.
 

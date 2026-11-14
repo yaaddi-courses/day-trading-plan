@@ -24,14 +24,14 @@ Intraday means "within a single trading day". If a news site says a stock "fell 
 ## A worked example {#example}
 Two people each have 10,000 dollars, and each believes the same stock will rise.
 
-**Maria, a position trader.** She buys 100 shares at 100 dollars on a Monday and holds them. Six months later the price is 112 dollars. She sells and earns 100 × (112 − 100) = 1,200 dollars, a gain of 12% on her 10,000. She made 2 trades in 6 months. On many days in between the price swung by several dollars, and she ignored it.
+**Maria, a position trader.** She buys 100 shares at 100 dollars on a Monday and holds them. Six months later the price is 112 dollars. She sells and earns 100 × (112 − 100) = 1,200 dollars, a gain of 12% on her 10,000. She made 1 round trip (a buy and its sell) in 6 months. On many days in between the price swung by several dollars, and she ignored it.
 
-**Ken, a day trader.** On Tuesday he buys 100 shares at 100.00 at 10:05 and sells them at 100.60 at 10:50. The gain is 100 × 0.60 = 60 dollars. Later that day he makes two more trades. One loses 25 dollars and the other gains 40. By the close he holds nothing. His net for the day is 60 − 25 + 40 = 75 dollars, which is 0.75% of his 10,000.
+**Ken, a day trader.** On Tuesday he buys 100 shares at 100.00 at 10:05 and sells them at 100.60 at 10:50. The gain is 100 × 0.60 = 60 dollars. Later that day he makes two more round trips. One loses 25 dollars and the other gains 40. By the close he holds nothing. His net for the day is 60 − 25 + 40 = 75 dollars, which is 0.75% of his 10,000.
 
 | | Maria (position) | Ken (day) |
 |---|---|---|
 | Holding time | Months | Minutes to hours |
-| Trades in a period | 2 in 6 months | 3 in one day |
+| Round trips in a period | 1 in 6 months | 3 in one day |
 | Overnight exposure | Yes, all the time | None |
 | Needs | Patience | Attention and discipline |
 

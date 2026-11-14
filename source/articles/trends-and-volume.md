@@ -55,7 +55,7 @@ The highs hover near 50 and the lows near 48. Nothing is rising or falling, so t
 | Situation | Typical approach |
 |---|---|
 | Uptrend | Look for dips to buy, stay above the trendline |
-| Downtrend | Avoid buying, or look for chances to sell short |
+| Downtrend | Avoid buying, or look for chances to sell short (borrow shares, sell them, and buy them back cheaper) |
 | Range-bound | Trade between the edges, watch for a break |
 | Volume spike | Check the news and whether the move holds |
 

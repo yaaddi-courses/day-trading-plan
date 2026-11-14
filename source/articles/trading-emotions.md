@@ -28,7 +28,7 @@ Imagine a trader whose plan allows at most 4 trades a day, each risking 100 doll
 
 **Overtrading.** Bored, and wishing to "make the day green", the trader makes 9 more small trades. At 3 dollars per trade in spreads and fees, that is 27 dollars in costs alone. With no setup behind them, each trade is a coin flip that costs money. By the close, the day shows −1,100 dollars: 950 from the first four trades (200 + 600 + 150) and 150 from the small ones, costs included.
 
-Compare that with the plan. A rule that size never rises after a loss would have capped the revenge trade at 100 dollars of risk, and a daily loss limit of 300 dollars would have ended the day right after it. The damage would have been 200 + 100 = 300 dollars, not 1,100. The difference is 800 dollars, which is 4% of a 20,000 dollar account, and it came from emotional decisions that no rule stopped.
+Compare that with the plan. A rule that risk never rises after a loss (normal size and normal stop) would have capped the revenge trade at 100 dollars of risk, and a daily loss limit of 300 dollars would have ended the day right after it. The damage would have been 200 + 100 = 300 dollars, not 1,100. The difference is 800 dollars, which is 4% of a 20,000 dollar account, and it came from emotional decisions that no rule stopped.
 
 | Pattern | Trigger | Counter |
 |---|---|---|
