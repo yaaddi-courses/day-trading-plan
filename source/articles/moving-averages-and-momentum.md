@@ -1,6 +1,6 @@
 # Moving averages and momentum indicators
 
-**Covers:** moving average, SMA, EMA, moving average crossover, RSI, overbought, oversold, MACD
+**Covers:** moving average, SMA, EMA, moving average crossover, RSI, overbought, oversold, MACD, momentum, indicator, indicators, signal line
 
 ## Smoothing the noise {#overview}
 Look at a raw price chart and you will see the price jump up and down all the time. It is hard to tell which way it is really heading. Indicators are calculations on the price that make one aspect easier to see. Two kinds are used the most: averages that smooth the price, and momentum indicators that measure how fast it is moving. Let's start with the averages.
@@ -28,6 +28,12 @@ Oversold is the mirror image. The price has fallen so far and so fast that peopl
 
 ## MACD {#macd}
 MACD stands for Moving Average Convergence Divergence. It compares two moving averages to show changes in momentum and trend direction. It subtracts a slower EMA from a faster one, then draws a signal line, which is an average of that result. When the MACD line crosses above its signal line, momentum is turning up. When it crosses below, momentum is turning down.
+
+## Momentum {#momentum}
+A stock rising quickly on heavy volume has strong momentum. Momentum can fade without warning. It describes what has happened, not what comes next.
+
+## Indicator {#indicator}
+Moving averages, RSI and MACD are indicators. They are built from past data, so they lag or mislead at times. Two indicators built from the same prices are not independent proof.
 
 ## A worked example {#example}
 The last five closing prices are 10, 11, 12, 13 and 14.

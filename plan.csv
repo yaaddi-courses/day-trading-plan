@@ -2,7 +2,8 @@ section,deck,pack,level,keywords,terms,kind,main_card_id
 Foundations,What Is Day Trading?,What is day trading,1,day trade|day trading|intraday,day trade|day trading|intraday,teach,2
 Foundations,What Is Day Trading?,Day trading vs position trading,1,position trading,position trading,teach,10
 Foundations,Markets & Sessions,Exchanges and tickers,1,exchange|ticker symbol,exchange|ticker symbol,teach,14
-Foundations,Markets & Sessions,Trading sessions and extended hours,1,trading session|pre-market|after-hours,trading session|pre-market|after-hours,teach,20
+Foundations,Markets & Sessions,Trading sessions and extended hours,1,trading session|pre-market|after-hours,trading session|pre-market|after-hours|regular session,teach,20
+Foundations,Markets & Sessions,Overnight session,1,overnight session,overnight session,teach,370
 Foundations,Order Types,Market orders,1,market order,market order,teach,28
 Foundations,Order Types,Limit orders,1,limit order,limit order,teach,32
 Foundations,Order Types,Stop and stop-limit orders,2,stop order|stop-limit order,stop order|stop-limit order,teach,36
@@ -15,7 +16,7 @@ Foundations,Trading Platforms & Tools,What a trading platform is,1,trading platf
 Foundations,Trading Platforms & Tools,Platform types and key features,2,charting platform|real-time data|Level II quotes,charting platform|real-time data|Level II quotes,teach,82
 Foundations,Trading Platforms & Tools,Broker platforms vs standalone charting tools,2,execution platform,,teach,90
 Foundations,Trading Platforms & Tools,Desktop vs mobile tradeoffs,2,hotkey,hotkey,teach,94
-Foundations,Trading Platforms & Tools,Commissions and platform costs,2,commission|payment for order flow,commission|payment for order flow,teach,98
+Foundations,Trading Platforms & Tools,Commissions and platform costs,2,commission|payment for order flow,commission|payment for order flow|market maker,teach,98
 Foundations,Rules & Regulation,Who regulates day trading,1,FINRA|SEC,FINRA|SEC,teach,104
 Foundations,Rules & Regulation,Pattern day trader rule and 2026 change,2,pattern day trader|intraday margin requirement,pattern day trader|intraday margin requirement,teach,110
 Reading the Market,Candlestick Basics,Reading a single candlestick,2,candlestick|candle body|wick,candlestick|candle body|wick,teach,116
@@ -35,7 +36,7 @@ Reading the Market,Chart Patterns,Double tops and double bottoms,3,double top|do
 Reading the Market,Chart Patterns,Head and shoulders and flags,3,head and shoulders|flag pattern,head and shoulders|flag pattern,teach,201
 Reading the Market,Checkpoint: Reading Charts,Checkpoint - Reading Charts,3,checkpoint trends|volume|indicators|chart patterns,,review,207
 Risk & Money Management,Position Sizing,Account equity and risk per trade,2,account equity|risk per trade,account equity|risk per trade,teach,211
-Risk & Money Management,Position Sizing,Calculating position size,3,position size,position size,teach,217
+Risk & Money Management,Position Sizing,Calculating position size,3,position size,position size|stop distance,teach,217
 Risk & Money Management,Stop-Loss & Risk-Reward,Setting a stop-loss and take-profit,2,stop-loss|take-profit,stop-loss|take-profit,teach,222
 Risk & Money Management,Stop-Loss & Risk-Reward,Risk-reward ratio,3,risk-reward ratio,risk-reward ratio,teach,228
 Risk & Money Management,Loss Limits & Overleveraging,Daily loss limits and drawdown,3,daily loss limit|drawdown,daily loss limit|drawdown,teach,233

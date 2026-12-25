@@ -1,6 +1,6 @@
 # Bid, ask, spread, liquidity and slippage
 
-**Covers:** bid, ask, spread, liquidity, slippage
+**Covers:** bid, ask, spread, liquidity, slippage, illiquid, thin stock, thin markets
 
 ## Why a stock has two prices {#overview}
 When you look up a stock, you usually see one number. It is natural to think that this number is the price, and that you can buy or sell at it. In practice, the market keeps two prices at the same moment, and the gap between them is part of what every trade costs you. Let's look at where the two prices come from, and then at how to measure that cost.
@@ -23,6 +23,9 @@ This matters more to a day trader than to someone who holds for years, because a
 
 ## Slippage {#slippage}
 Slippage is the difference between the price you expected and the price you actually got. It has two usual causes. The market can move between the moment you decide and the moment your order is filled. Or your order can be bigger than the number of shares waiting at the best price, so it has to take shares from the next price too. Slippage is usually against you, and it never appears as a line on your statement, which is why it is easy to overlook.
+
+## Illiquid {#illiquid}
+An illiquid stock often has a wide spread. Even a modest order can push the price against you, and getting out in a hurry can be costly. Traders call this a thin stock. Thin markets behave the same way.
 
 ## A worked example {#example}
 We have two stocks quoted at the same moment.

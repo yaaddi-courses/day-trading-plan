@@ -1,6 +1,6 @@
 # Reading a candlestick
 
-**Covers:** candlestick, candle body, candle bodies, wick, bullish candle, bearish candle
+**Covers:** candlestick, candle body, candle bodies, wick, bullish candle, bearish candle, candle
 
 ## Four prices in one shape {#overview}
 A line chart gives you one price for each moment, usually the last one. That hides a lot. During any five minutes, the price starts somewhere, wanders up and down, and ends somewhere else. A candlestick chart keeps four facts about each period: where the price started, where it ended, and the highest and lowest points it touched. Once you can read one candle, you can read a whole chart, so let's take a candle apart.

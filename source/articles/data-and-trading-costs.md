@@ -1,6 +1,6 @@
 # Market data and the costs of trading
 
-**Covers:** real-time data, Level II quotes, commission, payment for order flow
+**Covers:** real-time data, Level II quotes, commission, payment for order flow, market maker, quote, quotes, Level II, route, ETF
 
 ## What you see and what you pay {#overview}
 Before you have a single trading idea, two things already decide how well you can trade: how good the information on your screen is, and what each order quietly costs you. Both are easy to overlook, so let's go through them before any real money is involved.
@@ -8,14 +8,20 @@ Before you have a single trading idea, two things already decide how well you ca
 ## Real-time data {#real-time-data}
 Real-time data means live prices and quotes, updated as the market moves. The other kind is delayed data, usually 15 minutes behind or more, which many free services provide. Ask yourself what a price from 15 minutes ago is worth to a day trader. It describes a market that no longer exists. Some live data comes free with a broker, and some, from certain exchanges, costs a monthly fee.
 
+## Quote {#quote}
+A quote is what your screen shows for a stock right now, mainly the best bid and the best ask. A quote of 20.00 by 20.02 means buyers offer 20.00 and sellers ask 20.02. It is only useful to a day trader if it is live.
+
 ## Level II quotes {#level-ii-quotes}
 An ordinary quote shows you one bid and one ask. Level II quotes show the whole line of waiting prices on both sides, along with the number of shares waiting at each. That is the depth of the market. Reading it tells you where large orders are sitting and how far your own order could push the price.
 
 ## Commission {#commission}
-A commission is a fee the broker charges for carrying out a trade. It used to be 5 to 10 dollars per trade. Today most US brokers charge nothing for ordinary stock and ETF trades. Smaller charges can remain, such as regulatory fees on sales, or fees for certain data and order types.
+A commission is a fee the broker charges for carrying out a trade. It used to be 5 to 10 dollars per trade. Today most US brokers charge nothing for ordinary stock and ETF trades. An ETF is a fund whose shares trade like a stock. Smaller charges can remain, such as regulatory fees on sales, or fees for certain data and order types.
 
 ## Payment for order flow {#payment-for-order-flow}
 If the broker charges you nothing, how does it earn money? One answer is payment for order flow: a market maker pays the broker for the right to fill your order. That helps explain commission-free trading. It also raises a fair question, because the broker is paid for where your order goes, and that may not be the place with the best price for you. Regulators require brokers to report where they route orders and to seek good execution.
+
+## Market maker {#market-maker}
+When you press buy, another person is not always waiting at that exact second to sell. A market maker fills that gap by quoting a bid to buy and an ask to sell at the same time. It aims to profit from the spread across thousands of trades, and some of that profit funds the payment for order flow sent to brokers.
 
 ## A worked example {#example}
 Suppose a day trader makes 10 round trips a day, which is 20 orders. We compare two brokers over 20 trading days.

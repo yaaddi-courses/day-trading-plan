@@ -1,6 +1,6 @@
 # Trends, trendlines and trading volume
 
-**Covers:** uptrend, downtrend, trendline, range-bound, volume, volume spike
+**Covers:** uptrend, downtrend, trendline, range-bound, volume, volume spike, trend, pullback, trends, pullbacks, rally, dip, rallies
 
 ## Direction and participation {#overview}
 Two questions come before almost every trade. Where is the price heading? And how many people are behind the move? Trends answer the first question, and volume answers the second.
@@ -22,6 +22,12 @@ Volume is the number of shares that actually changed hands, bought and sold, dur
 
 ## Volume spike {#volume-spike}
 A volume spike is a sudden burst of trading, much larger than usual. It often points to unusually strong interest, caused by news, an earnings report or a break through an important level. A spike during a move up shows strong buying, and a spike during a move down shows strong selling.
+
+## Trend {#trend}
+A trend can be up, down or sideways, and it depends on the timeframe: a stock can rise over a week while falling this morning. Say which timeframe you mean.
+
+## Pullback {#pullback}
+In a rising stock, a short dip against the trend is called a pullback. While it is happening you cannot know whether it is only a pause or the start of a fall, which is why a stop-loss is still needed.
 
 ## A worked example {#example}
 Here are the daily highs and lows of a stock over six days:

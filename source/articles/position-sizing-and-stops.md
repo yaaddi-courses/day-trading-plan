@@ -1,6 +1,6 @@
 # Position sizing, stop-loss and risk-reward
 
-**Covers:** position size, account equity, risk per trade, stop-loss, take-profit, risk-reward ratio
+**Covers:** position size, stop distance, account equity, risk per trade, stop-loss, take-profit, risk-reward ratio, equity, position sizing
 
 ## Deciding how much, before deciding what {#overview}
 When you start, most of your attention goes to choosing what to buy. Experienced traders spend more of it on how much to buy and where to get out. Those two choices decide whether a bad streak is survivable. A good idea with a bad size can end an account, while a mediocre idea with a good size can last for years. Let's build the idea one number at a time.
@@ -21,6 +21,9 @@ A take-profit is the same idea on the other side. It is an order that sells auto
 Position size is the number of shares, or the dollar amount, that you buy in one trade, chosen to match the risk you accept. It follows from the other numbers:
 
 position size = risk per trade / (entry price − stop price)
+
+## Stop distance {#stop-distance}
+Stop distance is that gap in the formula: how far your stop-loss sits from your entry price. Buying at 50 with a stop at 49 sets a stop distance of 1 dollar per share. Risking 100 dollars lets you buy 100 shares, while a 2-dollar stop distance cuts that to 50 shares.
 
 ## Risk-reward ratio {#risk-reward-ratio}
 The risk-reward ratio compares what you stand to lose with what you stand to gain if the trade works. Risking 1 dollar to make 3 is a ratio of 1 to 3. The larger the gain compared with the loss, the less often you need to be right.

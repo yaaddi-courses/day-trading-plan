@@ -1,6 +1,6 @@
 # Timeframes, support, resistance and breaks
 
-**Covers:** timeframe, chart interval, support, resistance, breakout, breakdown
+**Covers:** timeframe, chart interval, support, resistance, breakout, breakdown, bounce, false breakout
 
 ## Choosing how closely to look {#overview}
 The same price history can look calm or violent depending on how closely you zoom in. And on almost any chart, certain prices seem to attract attention again and again. In this article we look at the zoom setting first, and then at the price levels traders mark.

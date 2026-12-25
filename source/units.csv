@@ -1,6 +1,6 @@
 id,title,description,min_level,section,image,section_image
 1,What Is Day Trading?,"Day trading vs. investing, and what closing every position same-day actually means.",1,Foundations,deck01.png,
-2,Markets & Sessions,"Exchanges, ticker symbols, and regular vs. pre-market/after-hours sessions.",1,Foundations,deck02.png,
+2,Markets & Sessions,"Exchanges, ticker symbols, and regular, pre-market, after-hours and overnight sessions.",1,Foundations,deck02.png,
 3,Order Types,"Market, limit, stop, and stop-limit orders.",1,Foundations,deck03.png,
 4,Bid Ask & Spread,"Bid, ask, spread, liquidity, and slippage.",1,Foundations,deck04.png,
 5,Brokerage Accounts & Margin,"Brokers, cash vs. margin accounts, buying power, and leverage.",1,Foundations,deck05.png,

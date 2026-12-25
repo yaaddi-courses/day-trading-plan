@@ -7,7 +7,7 @@ exchange,"A marketplace, like the New York Stock Exchange or Nasdaq, where stock
 ticker symbol,"The short letter code, like AAPL for Apple, used to identify a specific stock on an exchange.",https://www.investopedia.com/terms/t/tickersymbol.asp,14,markets-and-sessions#ticker-symbol
 pre-market,"The trading session before the official market open, usually thinner and choppier than regular hours.",https://www.investopedia.com/terms/p/premarket.asp,20,markets-and-sessions#pre-market
 after-hours,"The trading session after the official market close, usually thinner and choppier than regular hours.",https://www.investopedia.com/terms/a/afterhourstrading.asp,20,markets-and-sessions#after-hours
-trading session,"The block of time, like the regular 9:30am-4pm ET US stock market hours, during which trading actually happens.",,20,markets-and-sessions#trading-session
+trading session,"The block of time, like the regular 9:30am-4pm ET US stock market hours, during which trading actually happens.",https://en.wikipedia.org/wiki/Trading_day,20,markets-and-sessions#trading-session
 market order,"An order that buys or sells a stock immediately at the best price currently available, with no price guarantee.",https://www.investopedia.com/terms/m/marketorder.asp,28,order-types#market-order
 limit order,"An order that only buys or sells a stock at a specific price or better, even if that means it never fills.",https://www.investopedia.com/terms/l/limitorder.asp,32,order-types#limit-order
 stop order,"An order that sits inactive until the stock hits a chosen price, then automatically turns into a market order.",https://www.investopedia.com/terms/s/stoporder.asp,36,order-types#stop-order
@@ -33,7 +33,7 @@ commission,The fee a broker charges for executing a trade; most US stock brokers
 payment for order flow,"Money a broker earns by routing your order to a particular market maker to fill, which is part of how many brokers offer commission-free trading.",https://www.investopedia.com/terms/p/paymentoforderflow.asp,98,data-and-trading-costs#payment-for-order-flow
 FINRA,"The Financial Industry Regulatory Authority, the US organization that writes and enforces the rulebook brokers must follow.",https://www.finra.org/about,104,rules-and-regulation#finra
 SEC,"The Securities and Exchange Commission, the US government agency that regulates the stock markets and protects investors.",https://www.sec.gov/about,104,rules-and-regulation#sec
-pattern day trader,"A historical FINRA label for a margin-account trader making 4+ day trades in 5 business days; it required $25,000 minimum equity until that requirement was eliminated in June 2026 in favor of new intraday margin rules.",https://www.finra.org/rules-guidance/notices/26-10,110,rules-and-regulation#pattern-day-trader
+pattern day trader,"A historical FINRA label for a margin-account trader making 4+ day trades in 5 business days; it required $25,000 minimum equity until that requirement was eliminated in June 2026 in favor of new intraday margin rules (brokers have until October 20, 2027 to switch).",https://www.finra.org/rules-guidance/notices/26-10,110,rules-and-regulation#pattern-day-trader
 intraday margin requirement,"The 2026 FINRA rule that replaced the old $25,000 pattern-day-trader minimum, requiring brokers to hold equity in proportion to how much a trader is actually exposed to during the trading day.",https://www.finra.org/rules-guidance/notices/26-10,110,rules-and-regulation#intraday-margin-requirement
 candlestick,"A single chart symbol showing a stock's open, close, high, and low price for one time period, shaped like a candle with a body and wicks.",https://www.investopedia.com/trading/candlestick-charting-what-is-it/,116,candlesticks#candlestick
 wick,"The thin line above or below a candlestick's body, showing the highest and lowest prices reached during that period.",https://www.investopedia.com/trading/candlestick-charting-what-is-it/,116,candlesticks#wick
@@ -74,9 +74,9 @@ daily loss limit,"A fixed dollar amount that, once lost in a single day, means y
 drawdown,"The drop from an account's highest recent value down to a lower point, measured in dollars or as a percentage.",https://www.investopedia.com/terms/d/drawdown.asp,233,loss-limits-and-margin-calls#drawdown
 margin call,"A demand from your broker to deposit more money immediately, because losses on borrowed (margin) trades have eaten into your required equity.",https://www.investopedia.com/terms/m/margincall.asp,239,loss-limits-and-margin-calls#margin-call
 overleveraging,Borrowing or sizing a position so large relative to your account that even a small adverse price move can wipe out a large share of your equity.,https://www.investopedia.com/terms/l/leverage.asp,239,loss-limits-and-margin-calls#overleveraging
-FOMO,"Fear of missing out: the anxious urge to jump into a trade late, just because a stock is moving fast and you don't want to miss the gain.",,245,trading-emotions#fomo
+FOMO,"Fear of missing out: the anxious urge to jump into a trade late, just because a stock is moving fast and you don't want to miss the gain.",https://en.wikipedia.org/wiki/Fear_of_missing_out,245,trading-emotions#fomo
 revenge trading,"Immediately making a new, often oversized trade to try to win back money just lost, instead of following your normal plan.",https://www.benzinga.com/money/what-is-revenge-trading,249,trading-emotions#revenge-trading
-tilt,"A state of emotional frustration after a loss that pushes a trader into impulsive, undisciplined decisions.",,249,trading-emotions#tilt
+tilt,"A state of emotional frustration after a loss that pushes a trader into impulsive, undisciplined decisions.",https://en.wikipedia.org/wiki/Tilt_(poker),249,trading-emotions#tilt
 overtrading,"Placing far more trades than your plan calls for, often driven by boredom, excitement, or trying to force profits.",https://www.investopedia.com/terms/o/overtrading.asp,255,trading-emotions#overtrading
 trading journal,"A written log where a trader records every trade's setup, reasoning, result, and lessons learned to review later.",https://daytraderbusiness.com/basics/how-to-keep-a-day-trading-journal/,264,journal-backtest-and-trading-plan#trading-journal
 backtesting,Testing a set of trading rules against past price data to see how it would have performed before ever risking real money on it.,https://www.investopedia.com/terms/b/backtesting.asp,268,journal-backtest-and-trading-plan#backtesting
@@ -87,7 +87,7 @@ exit rule,"A specific, written condition in a trading plan that decides when to 
 trading strategy,"The overall method a trader uses to find trades, such as trading breakouts or trading pullbacks to a moving average.",https://www.investopedia.com/terms/t/trading-strategy.asp,282,journal-backtest-and-trading-plan#trading-strategy
 paper trading,"Practicing trades with fake, simulated money on a real price feed so mistakes don't cost anything while still learning.",https://www.investopedia.com/terms/p/papertrade.asp,287,paper-trading#paper-trading
 demo account,"A brokerage account funded with simulated money instead of real cash, used to paper trade a strategy risk-free.",https://www.investopedia.com/terms/p/papertrade.asp,287,paper-trading#demo-account
-AAPL,The ticker symbol for Apple stock on the exchange.,https://www.investopedia.com/terms/t/tickersymbol.asp,14,markets-and-sessions#aapl
+AAPL,The ticker symbol for Apple stock on the Nasdaq exchange.,https://www.investopedia.com/terms/t/tickersymbol.asp,14,markets-and-sessions#aapl
 NYSE,"The New York Stock Exchange, one of the largest stock exchanges in the world.",https://www.investopedia.com/terms/n/nyse.asp,14,markets-and-sessions#nyse
 day trades,Buying and selling (or short-selling and buying back) the exact same stock within the same single trading day.,https://www.investopedia.com/terms/d/daytrader.asp,,day-trading-basics#day-trade
 day-trade,Buying and selling (or short-selling and buying back) the exact same stock within the same single trading day.,https://www.investopedia.com/terms/d/daytrader.asp,,day-trading-basics#day-trade
@@ -105,3 +105,80 @@ moving averages,"A line that smooths out a stock's price by averaging it over a 
 daily loss limits,"A fixed dollar amount that, once lost in a single day, means you stop trading for the rest of that day no matter what.",https://www.investopedia.com/terms/d/drawdown.asp,,loss-limits-and-margin-calls#daily-loss-limit
 entry rules,"A specific, written condition in a trading plan that must be true before opening a new trade.",https://www.investopedia.com/terms/t/trading-plan.asp,,journal-backtest-and-trading-plan#entry-rule
 exit rules,"A specific, written condition in a trading plan that decides when to close a trade, whether it's winning or losing.",https://www.investopedia.com/terms/t/trading-plan.asp,,journal-backtest-and-trading-plan#exit-rule
+regular session,"The main, official daily market window (9:30 a.m. to 4:00 p.m. Eastern for US stocks) when trading activity is highest.",https://www.investopedia.com/terms/t/tradingsession.asp,20,markets-and-sessions#regular-session
+market maker,"A firm that continuously quotes both buy and sell prices for a stock, helping orders fill quickly and earning the spread.",https://www.investopedia.com/terms/m/marketmaker.asp,98,data-and-trading-costs#market-maker
+stop distance,"The per-share price gap between your entry price and your stop-loss level, used to calculate position size.",https://www.investopedia.com/terms/p/positionsizing.asp,217,position-sizing-and-stops#stop-distance
+trading platforms,"The software — a broker's own app or a separate program — you actually use to look at charts, place orders, and manage your account.",https://www.investopedia.com/terms/t/trading-platform.asp,,trading-platforms#trading-platform
+bids,The highest price a buyer is currently willing to pay for a stock right now.,https://www.investopedia.com/terms/b/bid.asp,,bid-ask-spread-liquidity-slippage#bid
+timeframes,"The length of time each candlestick or bar on a chart represents, like 1 minute, 5 minutes, or 1 day.",https://chartsview.co.uk/learn-to-trade/chart-timeframes-explained,,timeframes-and-price-levels#timeframe
+spreads,The gap between the current bid price and the current ask price of a stock.,https://www.investopedia.com/terms/b/bid-askspread.asp,,bid-ask-spread-liquidity-slippage#spread
+volumes,"The number of shares of a stock that actually changed hands, bought and sold, during a given time period.",https://www.investopedia.com/terms/v/volume.asp,,trends-and-volume#volume
+market makers,"A firm that continuously quotes both buy and sell prices for a stock, helping orders fill quickly and earning the spread.",https://www.investopedia.com/terms/m/marketmaker.asp,,data-and-trading-costs#market-maker
+stock,A security that represents part ownership of a company.,https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks,10,markets-and-sessions#stock
+stocks,A security that represents part ownership of a company.,https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks,9,markets-and-sessions#stock
+share,One unit of a company's stock.,https://www.investor.gov/introduction-investing/investing-basics/glossary/stock,64,markets-and-sessions#share
+shares,One unit of a company's stock.,https://www.investor.gov/introduction-investing/investing-basics/glossary/stock,163,markets-and-sessions#share
+order,An instruction to your broker to buy or sell.,https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders,28,order-types#order
+orders,An instruction to your broker to buy or sell.,https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders,26,order-types#order
+fill,"The completion of an order, and the price at which it happened.",https://en.wikipedia.org/wiki/Order_(exchange),28,order-types#fill
+fills,"The completion of an order, and the price at which it happened.",https://en.wikipedia.org/wiki/Order_(exchange),27,order-types#fill
+position,"What you currently hold in a stock: how many shares, bought or sold short.",https://en.wikipedia.org/wiki/Position_(finance),10,day-trading-basics#position
+positions,"What you currently hold in a stock: how many shares, bought or sold short.",https://en.wikipedia.org/wiki/Position_(finance),210,day-trading-basics#position
+margin,"Money borrowed from a broker to buy securities, with your account as collateral.",https://www.investor.gov/introduction-investing/investing-basics/glossary/margin-account,55,brokers-accounts-and-leverage#margin
+momentum,The strength and speed of a price move.,https://en.wikipedia.org/wiki/Momentum_(finance),182,moving-averages-and-momentum#momentum
+indicator,"A calculation from price or volume data, drawn on a chart to help read the market.",https://en.wikipedia.org/wiki/Technical_indicator,183,moving-averages-and-momentum#indicator
+indicators,"A calculation from price or volume data, drawn on a chart to help read the market.",https://en.wikipedia.org/wiki/Technical_indicator,302,moving-averages-and-momentum#indicator
+trend,The general direction a price has been moving.,https://en.wikipedia.org/wiki/Market_trend,152,trends-and-volume#trend
+trends,The general direction a price has been moving.,https://en.wikipedia.org/wiki/Market_trend,,trends-and-volume#trend
+pullback,A short move against the main trend.,https://en.wikipedia.org/wiki/Market_trend,183,trends-and-volume#pullback
+pullbacks,A short move against the main trend.,https://en.wikipedia.org/wiki/Market_trend,285,trends-and-volume#pullback
+reversal,"A change in the direction of a trend, from up to down or the other way.",https://en.wikipedia.org/wiki/Market_trend,194,chart-patterns#reversal
+chart pattern,A recognizable shape in price history that some traders use to guess what may happen next.,https://en.wikipedia.org/wiki/Chart_pattern,207,chart-patterns#chart-pattern
+chart patterns,A recognizable shape in price history that some traders use to guess what may happen next.,https://en.wikipedia.org/wiki/Chart_pattern,313,chart-patterns#chart-pattern
+illiquid,"Hard to buy or sell quickly without moving the price, because few people are trading it.",https://en.wikipedia.org/wiki/Market_liquidity,50,bid-ask-spread-liquidity-slippage#illiquid
+equity,What your account is worth: cash plus the market value of open positions.,https://en.wikipedia.org/wiki/Equity_(finance),110,position-sizing-and-stops#account-equity
+Level II,"A data feed showing every current bid and ask price waiting in line for a stock, not just the single best bid and ask.",https://www.investopedia.com/terms/l/level2.asp,81,data-and-trading-costs#level-ii-quotes
+quote,"The prices shown for a stock right now, such as its bid and ask.",https://en.wikipedia.org/wiki/Financial_quote,81,data-and-trading-costs#quote
+quotes,"The prices shown for a stock right now, such as its bid and ask.",https://en.wikipedia.org/wiki/Financial_quote,,data-and-trading-costs#quote
+exposure,"The total market value of your open positions, including any part bought with borrowed money.",https://en.wikipedia.org/wiki/Financial_risk,110,rules-and-regulation#exposure
+setup,The set of chart conditions that makes a trader consider a trade.,https://en.wikipedia.org/wiki/Technical_analysis,263,journal-backtest-and-trading-plan#setup
+overnight session,"A trading session from 9pm to 4am Eastern, Sunday through Thursday nights, on some US exchanges.",https://www.finra.org/investors/insights/extended-hours-trading,370,markets-and-sessions#overnight-session
+day traders,"People who open and close trades within the same day, ending the day with no open position.",https://www.investopedia.com/terms/d/daytrader.asp,,day-trading-basics#day-trading
+limit orders,"An order that only buys or sells a stock at a specific price or better, even if that means it never fills.",https://www.investopedia.com/terms/l/limitorder.asp,,order-types#limit-order
+market orders,"An order that buys or sells a stock immediately at the best price currently available, with no price guarantee.",https://www.investopedia.com/terms/m/marketorder.asp,,order-types#market-order
+stop orders,"An order that sits inactive until the stock hits a chosen price, then automatically turns into a market order.",https://www.investopedia.com/terms/s/stoporder.asp,,order-types#stop-order
+hotkeys,"A single keyboard shortcut, set up in advance, that instantly sends a specific order — used on desktop platforms so a trade doesn't need several clicks to fire.",https://www.investopedia.com/terms/t/trading-platform.asp,,trading-platforms#hotkey
+trendlines,A straight line drawn across a chart connecting a stock's recent highs or lows to show the direction it's been moving.,https://www.investopedia.com/terms/t/trendline.asp,,trends-and-volume#trendline
+uptrends,"A stretch of time where a stock's price is generally making higher highs and higher lows, moving upward overall.",https://www.investopedia.com/terms/u/uptrend.asp,,trends-and-volume#uptrend
+downtrends,"A stretch of time where a stock's price is generally making lower highs and lower lows, moving downward overall.",https://www.investopedia.com/terms/d/downtrend.asp,,trends-and-volume#downtrend
+candles,"A single chart symbol showing a stock's open, close, high, and low price for one time period, shaped like a candle with a body and wicks.",https://www.investopedia.com/trading/candlestick-charting-what-is-it/,,candlesticks#candlestick
+setups,The set of chart conditions that makes a trader consider a trade.,https://en.wikipedia.org/wiki/Technical_analysis,,journal-backtest-and-trading-plan#setup
+day trader,A person who opens and closes trades within the same day.,https://www.investopedia.com/terms/d/daytrader.asp,2,day-trading-basics#day-trading
+position sizing,Choosing how many shares to buy so the loss fits your risk limit.,https://en.wikipedia.org/wiki/Position_(finance),217,position-sizing-and-stops#position-size
+trigger price,The price that activates a waiting stop order.,https://en.wikipedia.org/wiki/Order_(exchange),36,order-types#stop-order
+execute,"To carry out an order, so the trade actually happens.",https://en.wikipedia.org/wiki/Order_(exchange),28,order-types#fill
+execution,The carrying out of an order in the market.,https://en.wikipedia.org/wiki/Order_(exchange),32,order-types#fill
+route,To send an order to a particular venue or firm to be filled.,https://en.wikipedia.org/wiki/Payment_for_order_flow,98,data-and-trading-costs#payment-for-order-flow
+brokerage,A firm that holds your account and places your orders.,https://en.wikipedia.org/wiki/Broker,287,brokers-accounts-and-leverage#broker
+self-regulatory,"Run by the industry itself, under government oversight.",https://en.wikipedia.org/wiki/Self-regulatory_organization,104,rules-and-regulation#finra
+rally,A rise in price over a period.,https://en.wikipedia.org/wiki/Market_trend,136,trends-and-volume#uptrend
+dip,A short fall in price.,https://en.wikipedia.org/wiki/Market_trend,195,trends-and-volume#uptrend
+bounce,A turn back up after a price fall.,https://en.wikipedia.org/wiki/Support_and_resistance,195,timeframes-and-price-levels#support
+candle,"One candlestick: the open, high, low and close of one period.",https://www.investopedia.com/trading/candlestick-charting-what-is-it/,116,candlesticks#candlestick
+thin stock,"A stock with few buyers and sellers, so small orders can move it.",https://en.wikipedia.org/wiki/Market_liquidity,50,bid-ask-spread-liquidity-slippage#illiquid
+thin markets,"Markets with few buyers and sellers, where prices move easily.",https://en.wikipedia.org/wiki/Market_liquidity,50,bid-ask-spread-liquidity-slippage#illiquid
+backtested,Tested against past price data.,https://en.wikipedia.org/wiki/Backtesting,287,journal-backtest-and-trading-plan#backtesting
+backtest,A test of trading rules against past price data.,https://en.wikipedia.org/wiki/Backtesting,268,journal-backtest-and-trading-plan#backtesting
+short selling,"Selling borrowed shares, hoping to buy them back cheaper.",https://en.wikipedia.org/wiki/Short_(finance),64,brokers-accounts-and-leverage#margin-account
+sell short,"To sell borrowed shares, hoping to buy them back cheaper.",https://en.wikipedia.org/wiki/Short_(finance),64,brokers-accounts-and-leverage#margin-account
+settlement,The step where money and shares actually change owners after a trade.,https://en.wikipedia.org/wiki/Settlement_(finance),64,brokers-accounts-and-leverage#cash-account
+ETF,Exchange-traded fund: a fund whose shares trade like a stock.,https://en.wikipedia.org/wiki/Exchange-traded_fund,,data-and-trading-costs#commission
+earnings,A company's reported profit for a period.,https://en.wikipedia.org/wiki/Earnings,20,markets-and-sessions#after-hours
+neckline,The line through the lows between the peaks of a head and shoulders pattern.,https://en.wikipedia.org/wiki/Head_and_shoulders_(chart_pattern),201,chart-patterns#head-and-shoulders
+pole,The sharp price move just before a flag pattern.,https://en.wikipedia.org/wiki/Chart_pattern,201,chart-patterns#flag-pattern
+signal line,"An average of the MACD line, used to spot turns.",https://en.wikipedia.org/wiki/MACD,191,moving-averages-and-momentum#macd
+limit price,The worst price you accept on a limit order.,https://en.wikipedia.org/wiki/Order_(exchange),32,order-types#stop-limit-order
+stop price,The price that activates a stop order.,https://en.wikipedia.org/wiki/Order_(exchange),36,order-types#stop-order
+round trip,One buy and its matching sell.,https://en.wikipedia.org/wiki/Day_trading,10,day-trading-basics#example
+false breakout,A break past a level that quickly fails and reverses.,https://en.wikipedia.org/wiki/Support_and_resistance,142,timeframes-and-price-levels#example
+rallies,A rise in price over a period.,https://en.wikipedia.org/wiki/Market_trend,,trends-and-volume#uptrend

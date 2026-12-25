@@ -1,12 +1,15 @@
 # The trading journal, backtesting and the trading plan
 
-**Covers:** trading journal, backtesting, win rate, trading plan, entry rule, exit rule, trading strategy
+**Covers:** trading journal, backtesting, win rate, trading plan, entry rule, exit rule, trading strategy, setup, backtested, backtest
 
 ## Turning trading into something you can improve {#overview}
 Try to remember your last ten trades without looking anything up. Most people recall the good ones as skill and the bad ones as bad luck, because memory edits the story. Written records and written rules replace that memory with evidence, and evidence tells you what to keep and what to drop. Let's go through the tools that do this.
 
 ## Trading journal {#trading-journal}
 A trading journal is a log you write for every trade so that you can review it later. A good entry holds the stock, the time, the entry and exit prices, the size, why you took the trade, what you felt, and whether you followed your plan. A screenshot of the chart helps.
+
+## Setup {#setup}
+A setup is the group of chart conditions that makes you consider a trade, for example a pullback to a moving average in a rising stock. You write it in your journal to see which setups work.
 
 ## Win rate {#win-rate}
 Win rate is the share of your trades that ended as winners. If 45 of 100 trades won, it is 45%. On its own it tells you very little. A trader who wins 70% of the time can still lose money if the losers are much bigger than the winners, so read the win rate together with the average win and the average loss.

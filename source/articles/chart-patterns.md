@@ -1,6 +1,6 @@
 # Chart patterns: double tops and bottoms, head and shoulders, flags
 
-**Covers:** double top, double bottom, head and shoulders, flag pattern
+**Covers:** double top, double bottom, head and shoulders, flag pattern, reversal, chart pattern, chart patterns, neckline, pole
 
 ## Shapes that repeat {#overview}
 If you look at enough price charts, you start to notice that certain shapes come back again and again. There is a reason. Many traders watch the same price levels and react in the same way, so their combined behavior leaves similar footprints. A pattern is not a law, though. It describes a situation where the odds may lean slightly to one side, and only if the pattern is confirmed. Let's meet four of them.
@@ -16,6 +16,12 @@ This pattern has three peaks. The middle one is the highest and is called the he
 
 ## Flag pattern {#flag-pattern}
 A flag is a pause in the middle of a strong move. After a sharp rise or fall, the price drifts sideways, or slightly against the move, inside a small rectangle. The sharp move is the pole, and the rectangle is the flag. Traders often expect the original move to continue once the flag ends.
+
+## Reversal {#reversal}
+Some chart patterns, such as a double top, are read as early signs of a reversal. They fail often enough that traders wait for confirmation, such as the price breaking a support level.
+
+## Chart pattern {#chart-pattern}
+A double top and a flag are chart patterns. Reading them involves judgement, and two people can see different shapes in the same chart. Treat a pattern as a reason to plan a trade, not as a forecast.
 
 ## A worked example {#example}
 **Double top.** A stock rises from 40 to 50, falls back to 46, then rises again to 50.1 and fails. The price turns down. The low of the middle dip is 46.

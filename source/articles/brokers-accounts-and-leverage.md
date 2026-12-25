@@ -1,6 +1,6 @@
 # Brokers, account types, buying power and leverage
 
-**Covers:** broker, cash account, margin account, buying power, leverage
+**Covers:** broker, cash account, margin account, buying power, leverage, margin, brokerage, short selling, sell short, settlement
 
 ## How you reach the market {#overview}
 You might picture buying a share as sending an order straight to the stock exchange. Individuals cannot do that. Your order goes through a licensed firm, and the kind of account you open with it decides one important thing: whether you may borrow. Borrowing is the feature that raises both the profits and the dangers of day trading the most, so let's go through it slowly.
@@ -19,6 +19,9 @@ Buying power is the total amount of stock the broker will let you buy at this mo
 
 ## Leverage {#leverage}
 Leverage means using borrowed money to control a larger position than your own cash could buy. It multiplies gains and losses by the same factor. At 2 to 1, a 1% move in the stock changes your equity by 2%.
+
+## Margin {#margin}
+Trading on margin lets you control more shares than your cash would buy. Losses are measured on the whole position, so they can use up your own money quickly, and the broker charges interest on loans that stay open.
 
 ## A worked example {#example}
 You have 5,000 dollars and a stock costs 50 dollars.

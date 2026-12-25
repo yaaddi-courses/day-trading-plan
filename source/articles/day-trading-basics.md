@@ -1,6 +1,6 @@
 # What day trading is, and how it differs from holding
 
-**Covers:** day trade, day trading, position trading, intraday, day-trade
+**Covers:** day trade, day trading, position trading, intraday, day-trade, position, positions, day trader, round trip
 
 ## One question: how long do you hold? {#overview}
 Think of two people who each buy shares. One plans to keep them for years because they believe in the company. The other plans to be out by the end of the afternoon. They may buy the very same stock. What separates them is how long they hold it, and that single choice changes the costs, the risks and how much attention each of them has to pay.
@@ -20,6 +20,9 @@ Position trading is the opposite. You hold a stock for weeks, months or years, a
 
 ## Intraday {#intraday}
 Intraday means "within a single trading day". If a news site says a stock "fell 4% intraday", the fall happened during one day and not over several. Day traders work almost entirely with intraday moves, so you will meet this word often.
+
+## Position {#position}
+Buying 50 shares opens a position, and selling those 50 shares closes it. A day trader aims to have no open position when the day ends.
 
 ## A worked example {#example}
 Two people each have 10,000 dollars, and each believes the same stock will rise.

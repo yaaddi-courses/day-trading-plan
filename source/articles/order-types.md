@@ -1,6 +1,6 @@
 # Order types: market, limit, stop and stop-limit
 
-**Covers:** market order, limit order, stop order, stop-limit order
+**Covers:** market order, limit order, stop order, stop-limit order, order, fill, orders, fills, trigger price, execute, execution, limit price, stop price
 
 ## An order is a set of instructions {#overview}
 When you trade, you do not only say "buy". You send an order, and it states what to buy, how many, and under what conditions. Those conditions decide two things, and no order can guarantee both: whether the trade happens, and at what price. Each order type chooses which of the two it protects. Let's see the four main types with that question in mind.
@@ -16,6 +16,12 @@ A stop order sleeps until the stock reaches a price you choose, called the stop 
 
 ## Stop-limit order {#stop-limit-order}
 A stop-limit order also waits for the stop price, but then it becomes a limit order instead of a market order. It has two prices: the stop price that triggers it, and the limit price that caps what you accept. It guarantees the price but not the fill. If the price falls through your limit very quickly, the order may never fill, and you stay in the position.
+
+## Order {#order}
+An order says what to trade, how many shares and on what conditions. Until it executes you do not own or sell anything, and you can usually cancel it.
+
+## Fill {#fill}
+An order to buy 100 shares may get a partial fill, for example 60 shares now and the rest later or never. Compare your fill price with the price you expected.
 
 ## A worked example {#example}
 Suppose you own 100 shares that trade at 50.00, and you want protection against a fall.
